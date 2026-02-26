@@ -13,13 +13,13 @@ Currently exploring the Web3 space and building on the Solana blockchain.
 
 ## Core Skills
 
-- Strong foundation in Data Structures & Algorithms
+- Web3 & Blockchain — Solana, Wallet Integration, Web3.js
 - Frontend — React, Vite, Tailwind CSS, HTML, CSS, JavaScript
 - Backend — Node.js, Express.js
-- Authentication & Security — JWT, bcrypt, OAuth
+- Authentication & Security — JWT, bcrypt
 - Database — MongoDB, Mongoose
 - Dev Tools — Git, GitHub, Postman, VS Code
-- Web3 & Blockchain — Solana, Wallet Integration, Web3.js
+- Strong foundation in Data Structures & Algorithms
 
 ---
 
