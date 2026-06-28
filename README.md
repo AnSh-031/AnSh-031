@@ -25,6 +25,9 @@ Currently exploring the Web3 space and building on the Solana blockchain.
 
 ## Projects
 
+**BoB – Blockchain-based Interbank Settlement System**
+BoB is a consortium-based interbank settlement platform that leverages Ethereum blockchain technology to provide secure, transparent, and real-time settlement processing between participating banks..
+
 **Solana Cloud Wallet**
 A full-stack Web3 wallet application built on Solana. Allows users to generate, manage and transact with their Solana wallets securely in the cloud.
 
